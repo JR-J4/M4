@@ -8,6 +8,18 @@
     <file url="file://$PROJECT_DIR$/L3-Joins/sql/example07_self_join.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/L3-Joins/sql/example08_subquery_scalar.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/L3-Joins/sql/example11_with_cte.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L4-TypesFunctions/sql/example01_data_types.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L4-TypesFunctions/sql/example02_numeric_functions.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L4-TypesFunctions/sql/example03_date_functions.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L4-TypesFunctions/sql/example04_string_functions.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example01_insert.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example02_update.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example03_delete.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example04_alter_table.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example05_keys_constraints.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example06_view.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example07_index.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/L6-ModifyData/sql/example08_common_mistakes.sql" dialect="MySQL" />
     <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/10ba1097-e8a0-4419-a010-44952ed4b1ec/console_1.sql" dialect="PostgreSQL" />
   </component>
 </project>
