@@ -7,6 +7,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="L7-Jdbc" />
+        <module name="L8-JdbcPractice" />
       </profile>
     </annotationProcessing>
   </component>

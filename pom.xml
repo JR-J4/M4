@@ -14,6 +14,7 @@
     <!-- Кожна лекція з Java-кодом — окремий модуль -->
     <modules>
         <module>L7-Jdbc</module>
+        <module>L8-JdbcPractice</module>
     </modules>
 
     <properties>

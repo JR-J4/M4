@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>ua.com.javarush.jsquad.m4</groupId>
+        <artifactId>J4-M4</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>L8-JdbcPractice</artifactId>
+
+    <name>L8 — JDBC на практиці</name>
+
+    <dependencies>
+        <!-- Єдина залежність лекції: JDBC-драйвер MySQL.
+             Інтерфейси JDBC (java.sql.*), RowSet (javax.sql.rowset.*)
+             і DataSource (javax.sql.*) уже є в JDK. -->
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>
