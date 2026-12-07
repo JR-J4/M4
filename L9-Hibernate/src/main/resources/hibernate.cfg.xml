@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<!--
+    Другий спосіб налаштувати Hibernate — XML-файл.
+    Його читає new Configuration().configure() (Example03_Configuration, блок 2).
+
+    URL, логін і пароль тут свідомо НЕ повторюємо: вони вже є в hibernate.properties,
+    який Hibernate підхоплює завжди. Тут — лише те, що відрізняється.
+-->
+<hibernate-configuration>
+    <session-factory>
+        <!-- У цьому варіанті SQL не друкуємо: значення з XML перекриває hibernate.properties -->
+        <property name="hibernate.show_sql">false</property>
+
+        <!-- Перелік Entity-класів: замість addAnnotatedClass() у коді -->
+        <mapping class="ua.com.javarush.jsquad.m4.entity.Shipper"/>
+        <mapping class="ua.com.javarush.jsquad.m4.entity.Product"/>
+    </session-factory>
+</hibernate-configuration>

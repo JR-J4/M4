@@ -15,6 +15,7 @@
     <modules>
         <module>L7-Jdbc</module>
         <module>L8-JdbcPractice</module>
+        <module>L9-Hibernate</module>
     </modules>
 
     <properties>
@@ -23,6 +24,7 @@
 
         <!-- Версії залежностей — в одному місці, модулі їх не повторюють -->
         <mysql-connector-j.version>26.10.0</mysql-connector-j.version>
+        <hibernate.version>7.4.18.Final</hibernate.version>
 
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     </properties>
@@ -35,6 +37,14 @@
                 <groupId>com.mysql</groupId>
                 <artifactId>mysql-connector-j</artifactId>
                 <version>${mysql-connector-j.version}</version>
+            </dependency>
+
+            <!-- Hibernate ORM (з L9). Пакет анотацій — jakarta.persistence.*,
+                 у старих лекціях було javax.persistence.* -->
+            <dependency>
+                <groupId>org.hibernate.orm</groupId>
+                <artifactId>hibernate-core</artifactId>
+                <version>${hibernate.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

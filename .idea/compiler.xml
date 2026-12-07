@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="L7-Jdbc" />
         <module name="L8-JdbcPractice" />
+        <module name="L9-Hibernate" />
       </profile>
     </annotationProcessing>
   </component>
