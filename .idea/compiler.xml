@@ -6,9 +6,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="L7-Jdbc" />
         <module name="L8-JdbcPractice" />
         <module name="L9-Hibernate" />
+        <module name="L10-Hql" />
+        <module name="L7-Jdbc" />
+        <module name="L11-EntityState" />
       </profile>
     </annotationProcessing>
   </component>

@@ -16,6 +16,8 @@
         <module>L7-Jdbc</module>
         <module>L8-JdbcPractice</module>
         <module>L9-Hibernate</module>
+        <module>L10-Hql</module>
+        <module>L11-EntityState</module>
     </modules>
 
     <properties>
